@@ -2,6 +2,8 @@
 
 A personal portfolio for Manuel David P. Delos Santos, electronics engineering student and the builder behind [SudoCold](https://github.com/SudoCold).
 
+**[Visit the live portfolio ↗](https://manuel-delos-santos-portfolio.vercel.app/)**
+
 Built with semantic HTML, CSS, vanilla JavaScript, and Vite. Includes a keyboard-accessible signal explorer and all four GitHub pinned repositories. Project illustrations are editorial representations, not app screenshots. Fonts are bundled locally; no analytics, tracking, or credentials are shipped.
 
 ## Development
