@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f2eb" />
+    <title>Manuel Delos Santos — Electronics Engineering Student & Builder</title>
+    <meta name="description" content="I'm Manuel David P. Delos Santos, an electronics engineering student building useful tools for reading, learning, and understanding code. Explore my projects." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Manuel Delos Santos — Curiosity, put to work." />
+    <meta property="og:description" content="Electronics engineering student. Curious by nature. Building tools for reading, learning, and understanding code." />
+    <meta property="og:image" content="/social-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner container">
+        <a class="brand" href="#home" aria-label="Manuel Delos Santos — back to top"><span class="brand-mark" aria-hidden="true">m<span>d</span>.</span><span class="brand-name">MANUEL<br>DELOS SANTOS</span></a>
+        <nav aria-label="Primary"><ul class="nav-links"><li><a href="#work">Work <span>__PROJECT_COUNT__</span></a></li><li><a href="#about">About</a></li><li><a href="#contact">Let’s connect <span aria-hidden="true">↗</span></a></li></ul></nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <section class="hero container" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow hero-intro"><span class="status-dot" aria-hidden="true"></span> ELECTRONICS ENGINEERING STUDENT</p>
+          <h1>Curiosity,<br>put to <span class="work-word">work<svg viewBox="0 0 300 24" fill="none" aria-hidden="true"><path d="M3 15C65 3 177 1 295 11M16 22c79-8 179-8 263-4" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span><span class="orange">.</span></h1>
+          <p class="hero-description">I’m <strong>Manuel David P. Delos Santos.</strong><br>An engineering student who likes taking ideas apart, figuring out how they work, and building something useful.</p>
+          <div class="hero-actions"><a href="#work" class="button button-dark">Explore my work <span aria-hidden="true">↘</span></a><a class="text-link" href="https://github.com/SudoCold" target="_blank" rel="noopener noreferrer">Find me on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
+          <div class="hero-footnote"><span>ENGINEERING MINDSET.</span><span>BUILDER’S CURIOSITY.</span></div>
+        </div>
+        <div class="signal-lab">
+          <div class="lab-heading"><span class="eyebrow">THE CURIOSITY LAB</span><span class="lab-index">EXP. 001</span></div>
+          <div class="lab-board">
+            <div class="board-meta"><span><span class="status-dot" aria-hidden="true"></span> SIGNAL EXPLORER</span><span>MD / DS</span></div>
+            <div class="oscilloscope">
+              <div class="scope-meta"><span>CH 01 <span class="scope-divider">/</span> <span id="wave-name">SINE WAVE</span></span><span id="frequency-display">2.0 Hz</span></div>
+              <svg id="wave-graph" viewBox="0 0 500 240" role="img" aria-label="Sine wave at 2.0 hertz across one second"><defs><pattern id="scope-grid" width="25" height="24" patternUnits="userSpaceOnUse"><path d="M25 0H0V24" fill="none" stroke="#394239" stroke-width="0.7"/></pattern></defs><rect width="500" height="240" fill="url(#scope-grid)"/><path d="M0 120H500M250 0V240" stroke="#65725b" stroke-width="0.7" stroke-dasharray="3 5"/><path id="wave-shadow" class="wave-shadow" d="M0 120C42 19 83 19 125 120S208 221 250 120S333 19 375 120S458 221 500 120"/><path id="wave-path" d="M0 120C42 19 83 19 125 120S208 221 250 120S333 19 375 120S458 221 500 120"/></svg>
+              <div class="scope-footer"><span>AMPLITUDE ±1 V</span><span>TIME WINDOW 1 s</span></div>
+            </div>
+            <div class="lab-controls" hidden>
+              <fieldset class="wave-options"><legend>Waveform</legend><label><input type="radio" name="waveform" value="sine" checked/><span>Sine</span></label><label><input type="radio" name="waveform" value="square"/><span>Square</span></label><label><input type="radio" name="waveform" value="triangle"/><span>Triangle</span></label></fieldset>
+              <div class="frequency-control"><label for="frequency">Frequency <output id="frequency-value" for="frequency">2.0 Hz</output></label><input type="range" id="frequency" min="1" max="5" value="2" step="0.1" aria-describedby="lab-hint" /></div>
+            </div>
+            <div class="board-bottom"><span aria-hidden="true">+ &nbsp; +</span><span>INPUT → EXPLORE → UNDERSTAND</span><span aria-hidden="true">+ &nbsp; +</span></div>
+          </div>
+          <div class="lab-caption"><span class="lab-spark" aria-hidden="true">✳</span><p id="lab-hint">Good things start with<br><strong>“what happens if…?”</strong></p><span class="hand-note" aria-hidden="true">go on, experiment ↗</span></div>
+        </div>
+      </section>
+      <div class="interest-strip"><div class="container strip-inner"><span>ALWAYS LEARNING. ALWAYS BUILDING.</span><span class="strip-item">Electronics <span aria-hidden="true">✳</span> Software <span aria-hidden="true">✳</span> Useful ideas</span><a href="#about" aria-label="Learn more about Manuel">A little about me <span aria-hidden="true">↓</span></a></div></div>
+      <section class="work-section container" id="work">
+        <div class="section-top"><p class="eyebrow"><span class="section-number">01 /</span> SELECTED WORK</p><a class="text-link" href="https://github.com/SudoCold?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories <span aria-hidden="true">↗</span></a></div>
+        <div class="work-heading"><h2>Ideas made<br><span class="muted">into useful things.</span></h2><p>A few things I’ve been building. <br>Selected from my GitHub pins.</p></div>
+        <ul class="projects-grid" role="list"><!-- PROJECTS --></ul>
+        <div class="work-bottom"><span class="eyebrow">SMALL TOOLS. THOUGHTFUL PURPOSE.</span><a class="text-link" href="https://github.com/SudoCold" target="_blank" rel="noopener noreferrer">More experiments on GitHub <span aria-hidden="true">↗</span></a></div>
+      </section>
+      <section class="about-section" id="about"><div class="container about-grid">
+        <div class="about-heading"><p class="eyebrow"><span class="section-number">02 /</span> THE PERSON BEHIND THE PROJECTS</p><h2>An engineer<br>in the making.<br><span class="muted">A learner<br>at heart.</span></h2><div class="identity-card"><img src="/manuel.webp" alt="Manuel’s GitHub profile avatar" width="72" height="72" loading="lazy"/><div><strong>Manuel Delos Santos</strong><span>@SudoCold on GitHub</span></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="1"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></svg></div></div>
+        <div class="about-copy"><p class="about-lead">I like understanding how things work.<br>Then making them work a little better.</p><p>I’m Manuel David P. Delos Santos, an electronics engineering student exploring the space between engineering and software.</p><p>I build tools for reading, learning, and understanding code. My projects include Android readers, Windows apps, and experiments with backend development. The common thread is simple: take an idea apart, make sense of it, and turn it into something useful.</p><p>There’s always something new to figure out. That’s the part I enjoy.</p><div class="toolbox"><h3 class="eyebrow">MY GROWING TOOLBOX</h3><ul><li>C++</li><li>C#</li><li>Python</li><li>TypeScript</li><li>JavaScript</li><li>.NET</li><li>Flask</li><li>SQL</li></ul></div><a class="text-link" href="https://www.facebook.com/kasr.kin.2025/" target="_blank" rel="noopener noreferrer">Find the human side on Facebook <span aria-hidden="true">↗</span></a></div>
+      </div></section>
+      <section class="contact-section container" id="contact"><div class="contact-top"><p class="eyebrow"><span class="section-number">03 /</span> OPEN A CONVERSATION</p><span class="contact-spark" aria-hidden="true">✳</span></div><div class="contact-grid"><h2>Have an idea?<br>Let’s <span>connect.</span></h2><div><p>A project, a question, or something interesting you’re building — I’d like to hear about it.</p><a class="button button-orange" href="https://www.facebook.com/kasr.kin.2025/" target="_blank" rel="noopener noreferrer">Say hello on Facebook <span aria-hidden="true">↗</span></a><div class="contact-links"><a class="text-link" href="https://github.com/SudoCold" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="https://www.linkedin.com/in/manuel-david-palma-d-b8b6052b6/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></div></div></div></section>
+    </main>
+    <footer class="site-footer container"><a class="footer-brand" href="#home">md.</a><p>© <span id="year">2026</span> Manuel Delos Santos<br><span>Stay curious. Keep building.</span></p><a class="text-link" href="#home">Back to top <span aria-hidden="true">↑</span></a></footer>
+  </body>
+</html>

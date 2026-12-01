@@ -1,0 +1,30 @@
+[
+  {
+    "name": "PhoneReaderAPK",
+    "url": "https://github.com/SudoCold/PhoneReaderAPK",
+    "description": "An Android reader that shows a few words at a time, with complete pictures.",
+    "language": "TypeScript",
+    "stars": 0
+  },
+  {
+    "name": "terms",
+    "url": "https://github.com/SudoCold/terms",
+    "description": "An offline Windows desktop glossary of finance, business, and MBA terms.",
+    "language": "JavaScript",
+    "stars": 0
+  },
+  {
+    "name": "CodeExplainer",
+    "url": "https://github.com/SudoCold/CodeExplainer",
+    "description": "Understand your code, one selection at a time.",
+    "language": "TypeScript",
+    "stars": 1
+  },
+  {
+    "name": "ai-terms",
+    "url": "https://github.com/SudoCold/ai-terms",
+    "description": "A modern offline Windows glossary of 200 AI, machine learning, deep learning, and LLM terms.",
+    "language": "JavaScript",
+    "stars": 0
+  }
+]
